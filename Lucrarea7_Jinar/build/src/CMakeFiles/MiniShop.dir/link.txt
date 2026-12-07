@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/MiniShop.dir/main.cpp.o CMakeFiles/MiniShop.dir/Produs.cpp.o CMakeFiles/MiniShop.dir/Electronice.cpp.o CMakeFiles/MiniShop.dir/Aliment.cpp.o CMakeFiles/MiniShop.dir/Notificare.cpp.o -o MiniShop 

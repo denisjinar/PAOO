@@ -1,0 +1,5 @@
+/mnt/c/Users/djina/Documents/PAOO/Lucrarea7_Jinar/build/CMakeFiles/edit_cache.dir
+/mnt/c/Users/djina/Documents/PAOO/Lucrarea7_Jinar/build/CMakeFiles/rebuild_cache.dir
+/mnt/c/Users/djina/Documents/PAOO/Lucrarea7_Jinar/build/src/CMakeFiles/MiniShop.dir
+/mnt/c/Users/djina/Documents/PAOO/Lucrarea7_Jinar/build/src/CMakeFiles/edit_cache.dir
+/mnt/c/Users/djina/Documents/PAOO/Lucrarea7_Jinar/build/src/CMakeFiles/rebuild_cache.dir
